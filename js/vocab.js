@@ -81,7 +81,7 @@ function renderFlash() {
           <div class="pos">(${esc(c.pos)})</div>
           <div class="face-actions">${speakBtn(c.word, `${ICON.volume} Phát âm`)}</div>
           <div class="srs-tag ${entry?.box >= 1 ? 'ok' : ''}">${srsText(entry)}</div>
-          <div class="hint muted">Bấm vào thẻ hoặc nhấn Space để lật</div>
+          <div class="hint muted">Bấm vào thẻ<span class="kbd-only"> hoặc nhấn Space</span> để lật</div>
         </div>
         <div class="face back">
           <div class="fc-meaning">${esc(c.meaning)}</div>
@@ -90,10 +90,10 @@ function renderFlash() {
         </div>
       </div>
     </div>
-    <div class="meta"><span>Thẻ ${f.idx + 1} / ${cards.length}</span><span class="muted small">Phím: Space lật · 1 chưa nhớ · 2 nhớ</span></div>
-    <div class="nav">
+    <div class="meta"><span>Thẻ ${f.idx + 1} / ${cards.length}</span><span class="muted small kbd-only">Phím: Space lật · 1 chưa nhớ · 2 nhớ</span></div>
+    <div class="nav flash-nav">
       <button class="btn" id="prev" ${f.idx === 0 ? 'disabled' : ''}>← Trước</button>
-      <div class="row">
+      <div class="row flash-marks">
         <button class="btn danger" id="unknown">Chưa nhớ</button>
         <button class="btn ok" id="known">${ICON.check} Nhớ</button>
       </div>

@@ -112,6 +112,7 @@ select:focus, input:focus, textarea:focus { outline: 2px solid var(--primary-sof
   position: sticky;
   top: 0;
   height: 100vh;
+  height: 100dvh;
   width: var(--side-w);
   flex: none;
   display: flex;
@@ -153,7 +154,7 @@ select:focus, input:focus, textarea:focus { outline: 2px solid var(--primary-sof
   cursor: pointer;
 }
 .cl-btn { width: 30px; font-size: 1rem; line-height: 1; }
-.cl-all { flex: 1; font-weight: 500; }
+.cl-all { flex: 1; font-weight: 500; white-space: nowrap; }
 .cl-btn:hover:not(:disabled), .cl-all:hover { border-color: var(--primary); color: var(--primary); }
 .cl-btn:disabled { opacity: 0.35; cursor: default; }
 .nav-sep { height: 1px; background: var(--border); margin: 4px 8px; }
@@ -507,13 +508,14 @@ details.review-item .card { border: none; box-shadow: none; margin: 0; }
 .history th { color: var(--muted); font-weight: 500; }
 
 /* ========== Ngữ pháp ========== */
-.grammar-layout { display: grid; grid-template-columns: 220px 1fr; gap: 16px; align-items: start; }
+.grammar-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 16px; align-items: start; }
 .toc { position: sticky; top: 16px; padding: 14px; display: flex; flex-direction: column; gap: 2px; font-size: 0.88rem; }
 .toc-title { font-weight: 600; margin-bottom: 6px; padding: 0 8px; }
 .toc a { color: var(--muted); text-decoration: none; padding: 5px 8px; border-radius: 6px; }
 .toc a:hover { background: var(--bg); color: var(--primary); }
 
-.md { padding: 24px 28px; }
+.md { padding: 24px 28px; overflow-wrap: break-word; }
+.md code { white-space: normal; }
 .md h2 { font-size: 1.4rem; margin: 0 0 10px; }
 .md h3 { font-size: 1.12rem; margin: 28px 0 10px; padding-top: 4px; scroll-margin-top: 16px; color: var(--primary); }
 .md h4 { font-size: 1rem; margin: 18px 0 8px; }
@@ -618,10 +620,33 @@ details.review-item .card { border: none; box-shadow: none; margin: 0; }
 .hide-text .en.show { filter: none; user-select: auto; }
 
 /* ========== Điện thoại / máy tính bảng ========== */
+/* Máy tính bảng: thu gọn thanh bên để nội dung rộng hơn */
+@media (max-width: 1024px) {
+  :root { --side-w: 208px; }
+  .content { padding: 22px 22px 48px; }
+}
+
 @media (max-width: 900px) {
-  .grammar-layout { grid-template-columns: 1fr; }
-  .toc { position: static; flex-direction: row; flex-wrap: wrap; }
-  .toc-title { width: 100%; }
+  .grammar-layout { grid-template-columns: minmax(0, 1fr); }
+  /* Mục lục thành một hàng cuộn ngang thay vì chiếm nhiều dòng */
+  .toc { position: static; flex-direction: row; flex-wrap: nowrap; overflow-x: auto; gap: 6px; padding: 10px; scrollbar-width: none; }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc-title { display: none; }
+  .toc a { flex: none; white-space: nowrap; background: var(--bg); border: 1px solid var(--border); border-radius: 20px; padding: 5px 12px; }
+}
+
+/* Thiết bị cảm ứng: bỏ hover "dính" sau khi chạm, ẩn gợi ý phím tắt, nút lớn hơn */
+@media (hover: none) {
+  .opt:hover:not(:disabled):not(.selected) { border-color: var(--border); background: var(--card); }
+  .lesson-card:hover { transform: none; box-shadow: none; border-color: var(--border); }
+  .lesson-card.is-current:hover { border-color: var(--primary); }
+  .lesson-card:hover .lc-arrow, .lesson-card:hover .lc-go { transform: none; }
+  .side-nav button:hover:not(.active) { background: transparent; }
+  .kbd-only, .shortcuts { display: none; }
+  .icon-btn { min-width: 36px; min-height: 34px; padding: 4px 9px; }
+  .cl-btn { width: 34px; min-height: 30px; }
+  .chip-btn { min-width: 40px; height: 36px; border-radius: 18px; }
+  .grid button { width: 40px; height: 40px; }
 }
 
 @media (max-width: 720px) {
@@ -673,13 +698,49 @@ details.review-item .card { border: none; box-shadow: none; margin: 0; }
   .roadmap .road-label, .roadmap .road-pct { display: none; }
   .roadmap .road-step.active .road-label { display: inline; }
   .card { padding: 16px; }
-  .md { padding: 18px; }
+  .md { padding: 18px 14px; }
+  .md-table { min-width: 460px; font-size: 0.86rem; }
+  .md-table th, .md-table td { padding: 6px 8px; }
+  .md .tip { padding: 10px 12px; }
   .stem { font-size: 1rem; }
   .face .word { font-size: 1.6rem; }
   .vocab .syn-col, .srs-col { display: none; }
   .check.right { margin-left: 0; }
-  .sentence { padding: 12px; gap: 10px; }
+  .sentence { padding: 12px; gap: 10px; flex-wrap: wrap; }
+  .sentence-body { flex: 1 1 calc(100% - 40px); }
+  .sentence-actions { width: 100%; justify-content: flex-end; }
   #toast { bottom: 84px; }
+
+  /* iOS tự phóng to khi chạm vào ô nhập có chữ < 16px */
+  select, input, textarea, .speech-controls select { font-size: 16px; }
+
+  /* Lưới chọn câu thi thử: một hàng cuộn ngang để câu hỏi không bị đẩy xuống */
+  .exam-grid { flex-wrap: nowrap; overflow-x: auto; padding: 2px 2px 6px; margin-bottom: 12px; scrollbar-width: thin; }
+  .exam-grid button { flex: none; }
+  .exam-bar { padding: 10px 14px; }
+  .timer { font-size: 1.25rem; }
+
+  /* Danh sách từ: mỗi từ thành một khối gọn (từ ở trên, nghĩa ở dưới) */
+  .vocab-list thead { display: none; }
+  .vocab-list tbody tr { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "spk word chk" "spk mean chk"; column-gap: 12px; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--border); }
+  .vocab-list tbody tr:last-child { border-bottom: none; }
+  .vocab-list tbody td { padding: 0; border: none; }
+  .vocab-list td:nth-child(1) { grid-area: spk; }
+  .vocab-list td:nth-child(2) { grid-area: word; }
+  .vocab-list td:nth-child(3) { grid-area: mean; color: var(--muted); font-size: 0.9rem; }
+  .vocab-list td:nth-child(6) { grid-area: chk; }
+  .vocab-list td[colspan] { grid-column: 1 / -1; padding: 12px; }
+  .vocab-list input[type="checkbox"] { width: 22px; height: 22px; }
+
+  /* Flashcard: hai nút Nhớ/Chưa nhớ to, chiếm cả hàng; Trước/Sau ở dưới */
+  .flashcard { height: 280px; }
+  .flash-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .flash-marks { grid-column: 1 / -1; order: -1; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .flash-marks .btn { padding: 12px; }
+
+  /* Nút điều hướng câu: dễ bấm */
+  .nav .btn { padding: 10px 16px; }
+  .toolbar .search { min-width: 0; }
 }
 
 /* ========== Bổ sung: icon, lộ trình, phản hồi, thống kê ========== */

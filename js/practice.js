@@ -319,7 +319,7 @@ function renderExam() {
       <span class="muted">Đã làm ${answered}/${n}</span>
       <button class="btn primary" id="submit">Nộp bài</button>
     </div>
-    <div class="grid" aria-label="Chọn câu">${ex.questions.map((x, i) =>
+    <div class="grid exam-grid" aria-label="Chọn câu">${ex.questions.map((x, i) =>
       `<button data-i="${i}" class="${ex.answers[x.id] ? 'answered' : ''} ${i === ex.idx ? 'current' : ''}" aria-label="Câu ${i + 1}${ex.answers[x.id] ? ', đã làm' : ''}">${i + 1}</button>`).join('')}
     </div>
     ${questionCard(q, { chosen: ex.answers[q.id] })}
@@ -343,6 +343,12 @@ function renderExam() {
 
   $main.querySelectorAll('.opt').forEach((b) => (b.onclick = () => choose(b.dataset.letter)));
   $main.querySelectorAll('.grid button').forEach((b) => (b.onclick = () => go(Number(b.dataset.i))));
+  // Trên điện thoại lưới câu là một hàng cuộn ngang: giữ câu hiện tại trong tầm nhìn
+  const grid = $main.querySelector('.exam-grid');
+  const cur = grid.querySelector('.current');
+  if (cur && grid.scrollWidth > grid.clientWidth) {
+    grid.scrollLeft = cur.offsetLeft - grid.offsetLeft - (grid.clientWidth - cur.offsetWidth) / 2;
+  }
   document.getElementById('prev').onclick = () => go(ex.idx - 1);
   document.getElementById('next').onclick = () => go(ex.idx + 1);
   document.getElementById('submit').onclick = () => {
