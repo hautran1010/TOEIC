@@ -284,5 +284,260 @@
         "Từ vựng"
       ]
     }
+  },
+  {
+    "id": "NGAY29",
+    "file": "NGAY29.json",
+    "num": 29,
+    "label": "Ngày 29",
+    "title": "NGÀY 29 - MỆNH ĐỀ QUAN HỆ",
+    "topic": "Mệnh đề quan hệ",
+    "questions": 44,
+    "sections": 7,
+    "hasGrammar": true,
+    "words": [
+      "pay",
+      "bill",
+      "actress",
+      "attractive",
+      "visit",
+      "be located in",
+      "secure",
+      "good pay",
+      "ever",
+      "see",
+      "assistant",
+      "trust",
+      "sample",
+      "order",
+      "town",
+      "nice",
+      "client",
+      "doctor",
+      "job",
+      "apartment",
+      "balcony",
+      "popular",
+      "local resident",
+      "architect",
+      "design",
+      "gift shop",
+      "recommend",
+      "analyst",
+      "absolutely",
+      "busy",
+      "look for",
+      "rob",
+      "police",
+      "work with",
+      "person",
+      "name",
+      "neighborhood",
+      "live",
+      "fly to",
+      "capital city",
+      "country / vietnam",
+      "meet",
+      "beautiful",
+      "benefit",
+      "health insurance",
+      "cover",
+      "partner",
+      "meet one's needs",
+      "insurance company",
+      "move into",
+      "double",
+      "the number of",
+      "notify",
+      "flight attendant",
+      "take off",
+      "refer to",
+      "attached",
+      "agenda",
+      "contribution",
+      "branch office",
+      "excellent",
+      "overseas",
+      "be required to",
+      "essential",
+      "training session",
+      "involve",
+      "enter data",
+      "industrial complex",
+      "house",
+      "manufacturer",
+      "temporary worker",
+      "on a weekly basis",
+      "workplace",
+      "consist of",
+      "employee",
+      "under the age of",
+      "candidate",
+      "qualification",
+      "suitable for",
+      "reduce",
+      "unnecessary",
+      "expense",
+      "exhibition",
+      "attract",
+      "last",
+      "on time",
+      "department",
+      "paycheck",
+      "person in charge",
+      "assessment form",
+      "participant",
+      "organizational structure",
+      "explore",
+      "available",
+      "executive",
+      "detail",
+      "task",
+      "have the chance to v",
+      "for the first time",
+      "pleased with",
+      "service",
+      "let someone know",
+      "dedicated",
+      "sales clerk",
+      "valuable",
+      "rare",
+      "experience",
+      "recognize"
+    ],
+    "qtags": {
+      "NGAY29#0-1": [
+        "Đại từ"
+      ],
+      "NGAY29#0-2": [
+        "Đại từ"
+      ],
+      "NGAY29#0-3": [
+        "Đại từ"
+      ],
+      "NGAY29#0-4": [
+        "Đại từ"
+      ],
+      "NGAY29#1-1": [
+        "Đại từ"
+      ],
+      "NGAY29#1-2": [
+        "Đại từ"
+      ],
+      "NGAY29#1-3": [
+        "Đại từ"
+      ],
+      "NGAY29#1-4": [
+        "Đại từ"
+      ],
+      "NGAY29#2-1": [
+        "Đại từ"
+      ],
+      "NGAY29#2-2": [
+        "Từ vựng"
+      ],
+      "NGAY29#2-3": [
+        "Từ vựng"
+      ],
+      "NGAY29#2-4": [
+        "Từ vựng"
+      ],
+      "NGAY29#2-5": [
+        "Đại từ"
+      ],
+      "NGAY29#3-1": [
+        "Từ vựng"
+      ],
+      "NGAY29#3-2": [
+        "Đại từ"
+      ],
+      "NGAY29#3-3": [
+        "Đại từ"
+      ],
+      "NGAY29#3-4": [
+        "Trạng từ"
+      ],
+      "NGAY29#4-1": [
+        "Giới từ"
+      ],
+      "NGAY29#4-2": [
+        "Đại từ"
+      ],
+      "NGAY29#4-3": [
+        "Chia thì"
+      ],
+      "NGAY29#4-4": [
+        "Từ vựng"
+      ],
+      "NGAY29#4-5": [
+        "Đại từ"
+      ],
+      "NGAY29#4-6": [
+        "Đại từ"
+      ],
+      "NGAY29#4-7": [
+        "Từ vựng"
+      ],
+      "NGAY29#4-8": [
+        "Đại từ"
+      ],
+      "NGAY29#5-1": [
+        "Đại từ"
+      ],
+      "NGAY29#5-2": [
+        "Đại từ"
+      ],
+      "NGAY29#5-3": [
+        "Từ vựng"
+      ],
+      "NGAY29#5-4": [
+        "Từ vựng"
+      ],
+      "NGAY29#5-5": [
+        "Từ vựng"
+      ],
+      "NGAY29#5-6": [
+        "Trạng từ"
+      ],
+      "NGAY29#5-7": [
+        "Từ vựng"
+      ],
+      "NGAY29#5-8": [
+        "Giới từ"
+      ],
+      "NGAY29#5-9": [
+        "Từ vựng"
+      ],
+      "NGAY29#5-10": [
+        "Đại từ"
+      ],
+      "NGAY29#5-11": [
+        "Từ vựng"
+      ],
+      "NGAY29#5-12": [
+        "Đại từ"
+      ],
+      "NGAY29#5-13": [
+        "Chủ động / bị động"
+      ],
+      "NGAY29#5-14": [
+        "Đại từ"
+      ],
+      "NGAY29#5-15": [
+        "Đại từ"
+      ],
+      "NGAY29#6-16": [
+        "Chủ động / bị động"
+      ],
+      "NGAY29#6-17": [
+        "Từ vựng"
+      ],
+      "NGAY29#6-18": [
+        "Từ vựng"
+      ],
+      "NGAY29#6-19": [
+        "Điền câu vào đoạn văn"
+      ]
+    }
   }
 ]
