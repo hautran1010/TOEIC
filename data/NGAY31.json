@@ -1,0 +1,1887 @@
+{
+  "title": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+  "sections": [
+    {
+      "name": "II. Chọn đáp án đúng",
+      "idx": 0,
+      "count": 10
+    },
+    {
+      "name": "III. Bài tập TOEIC thực tế",
+      "idx": 1,
+      "count": 20
+    }
+  ],
+  "questions": [
+    {
+      "id": "NGAY31#0-1",
+      "day": "NGAY31",
+      "num": "1",
+      "section": "II. Chọn đáp án đúng",
+      "sectionIdx": 0,
+      "stem": "All staff members should attend the meeting ------- for July 20.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "schedule"
+        },
+        {
+          "letter": "B",
+          "text": "schedules"
+        },
+        {
+          "letter": "C",
+          "text": "scheduling"
+        },
+        {
+          "letter": "D",
+          "text": "scheduled"
+        }
+      ],
+      "answer": "D",
+      "explanation": [
+        "Câu đã có động từ chính là `should attend`, nên chỗ trống cần rút gọn mệnh đề quan hệ cho danh từ `the meeting` (`which is scheduled for July 20`).",
+        "Vì cuộc họp *được lên lịch* (mang nghĩa bị động), ta rút gọn dùng quá khứ phân từ (V3/ed): `scheduled`.",
+        "Loại **(A)**, **(B)** vì là động từ chia thì; loại **(C)** vì `scheduling` mang nghĩa chủ động.",
+        "**Bẫy TOEIC:** Dễ chọn **(C)** `scheduling` vì nghĩ cuộc họp \"đang diễn ra\". Nhưng cuộc họp không tự lên lịch được, nên phải dùng bị động. Cụm `be scheduled for + thời gian` gần như luôn dùng V3: *the meeting scheduled for…*."
+      ],
+      "meaning": "Tất cả nhân viên nên tham dự cuộc họp được lên lịch vào ngày 20 tháng 7.",
+      "vocab": [
+        {
+          "word": "staff member",
+          "pos": "n",
+          "meaning": "nhân viên",
+          "synonyms": "employee, personnel, worker"
+        },
+        {
+          "word": "attend",
+          "pos": "v",
+          "meaning": "tham dự",
+          "synonyms": "participate in, join, be present at"
+        },
+        {
+          "word": "be scheduled for",
+          "pos": "v.phr",
+          "meaning": "được lên lịch vào",
+          "synonyms": "be set for, be planned for"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "should attend",
+        "the meeting"
+      ]
+    },
+    {
+      "id": "NGAY31#0-2",
+      "day": "NGAY31",
+      "num": "2",
+      "section": "II. Chọn đáp án đúng",
+      "sectionIdx": 0,
+      "stem": "The number of people ------- a second car has risen sharply.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "purchase"
+        },
+        {
+          "letter": "B",
+          "text": "purchases"
+        },
+        {
+          "letter": "C",
+          "text": "purchasing"
+        },
+        {
+          "letter": "D",
+          "text": "purchased"
+        }
+      ],
+      "answer": "C",
+      "explanation": [
+        "Câu đã có động từ chính là `has risen`, nên chỗ trống cần rút gọn mệnh đề quan hệ cho danh từ `people` (`who purchase / who are purchasing`).",
+        "Vì con người tự `mua` xe (mang nghĩa chủ động) và có tân ngữ `a second car` phía sau, ta rút gọn dùng hiện tại phân từ (V-ing): `purchasing`.",
+        "Loại **(A)**, **(B)** vì là động từ chia thì; loại **(D)** vì `purchased` mang nghĩa bị động.",
+        "**Bẫy TOEIC:** Chủ ngữ thật của câu là `The number` (số ít), nên động từ chính là `has risen`, không phải *have risen*. Đừng nhầm với `A number of + N số nhiều` (đi với động từ số nhiều). Thấy `people` số nhiều đứng sát chỗ trống cũng dễ chọn nhầm **(A)** `purchase`."
+      ],
+      "meaning": "Số lượng người mua chiếc xe hơi thứ hai đã tăng mạnh.",
+      "vocab": [
+        {
+          "word": "the number of + N(số nhiều)",
+          "pos": "phr",
+          "meaning": "số lượng của",
+          "synonyms": "the quantity of, the figure for"
+        },
+        {
+          "word": "purchase",
+          "pos": "v",
+          "meaning": "mua",
+          "synonyms": "buy, acquire, obtain"
+        },
+        {
+          "word": "rise sharply",
+          "pos": "v.phr",
+          "meaning": "tăng mạnh",
+          "synonyms": "increase significantly, surge, soar"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "has risen",
+        "people",
+        "a second car",
+        "The number"
+      ]
+    },
+    {
+      "id": "NGAY31#0-3",
+      "day": "NGAY31",
+      "num": "3",
+      "section": "II. Chọn đáp án đúng",
+      "sectionIdx": 0,
+      "stem": "The locations ------- by Darton Moving include the cities of Benton and Alice.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "service"
+        },
+        {
+          "letter": "B",
+          "text": "servicing"
+        },
+        {
+          "letter": "C",
+          "text": "serviced"
+        },
+        {
+          "letter": "D",
+          "text": "services"
+        }
+      ],
+      "answer": "C",
+      "explanation": [
+        "Câu đã có động từ chính là `include`, nên chỗ trống cần rút gọn mệnh đề quan hệ cho `The locations` (`which are serviced by Darton Moving`).",
+        "Phía sau có `by Darton Moving` (dấu hiệu bị động), nên ta rút gọn bằng quá khứ phân từ (V3/ed): `serviced`.",
+        "Loại **(A)**, **(D)** vì là động từ chia thì; loại **(B)** vì `servicing` mang nghĩa chủ động.",
+        "**Bẫy TOEIC:** `service` vừa là danh từ vừa là động từ, nên *The locations service…* trông giống chủ ngữ + động từ. Nhưng câu đã có `include`, thêm động từ chia thì nữa sẽ thành hai động từ mà không có liên từ. Hãy nhìn `by` phía sau: đó là dấu hiệu chọn V3."
+      ],
+      "meaning": "Các địa điểm được phục vụ bởi Darton Moving bao gồm các thành phố Benton và Alice.",
+      "vocab": [
+        {
+          "word": "location",
+          "pos": "n",
+          "meaning": "địa điểm, vị trí",
+          "synonyms": "site, area, venue"
+        },
+        {
+          "word": "service",
+          "pos": "v",
+          "meaning": "cung cấp dịch vụ, bảo dưỡng",
+          "synonyms": "serve, maintain, support"
+        },
+        {
+          "word": "include",
+          "pos": "v",
+          "meaning": "bao gồm",
+          "synonyms": "comprise, consist of, contain"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "include",
+        "The locations",
+        "by Darton Moving"
+      ]
+    },
+    {
+      "id": "NGAY31#0-4",
+      "day": "NGAY31",
+      "num": "4",
+      "section": "II. Chọn đáp án đúng",
+      "sectionIdx": 0,
+      "stem": "There are only two flights ------- for Paris on Tuesday.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "leave"
+        },
+        {
+          "letter": "B",
+          "text": "leaving"
+        },
+        {
+          "letter": "C",
+          "text": "left"
+        },
+        {
+          "letter": "D",
+          "text": "leaves"
+        }
+      ],
+      "answer": "B",
+      "explanation": [
+        "Câu đã có động từ chính là `are`, nên chỗ trống cần rút gọn mệnh đề quan hệ cho `two flights` (`which leave for Paris`).",
+        "`leave` là nội động từ (không có dạng bị động) và mang nghĩa chủ động (chuyến bay khởi hành đi Paris), nên ta rút gọn dùng V-ing: `leaving`.",
+        "Loại **(A)**, **(D)** vì là động từ chia thì; loại **(C)** vì `left` mang nghĩa bị động (sai với nội động từ).",
+        "**Bẫy TOEIC:** **(C)** `left` là quá khứ của `leave` nên dễ bị chọn vì nghĩ \"chuyến bay đã khởi hành\". V3 đặt sau danh từ mang nghĩa **bị động**, không mang nghĩa thì quá khứ. Với nội động từ (`leave for`, `arrive`, `depart`), dùng V-ing."
+      ],
+      "meaning": "Chỉ có hai chuyến bay khởi hành đi Paris vào thứ Ba.",
+      "vocab": [
+        {
+          "word": "flight",
+          "pos": "n",
+          "meaning": "chuyến bay",
+          "synonyms": "air journey, departure"
+        },
+        {
+          "word": "leave for",
+          "pos": "v.phr",
+          "meaning": "rời đi đến, khởi hành đi",
+          "synonyms": "depart for, head to"
+        },
+        {
+          "word": "only",
+          "pos": "adv",
+          "meaning": "chỉ, duy nhất",
+          "synonyms": "merely, solely, just"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "two flights"
+      ]
+    },
+    {
+      "id": "NGAY31#0-5",
+      "day": "NGAY31",
+      "num": "5",
+      "section": "II. Chọn đáp án đúng",
+      "sectionIdx": 0,
+      "stem": "The letter ------- in the morning was an invitation to an end-of-year party.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "send"
+        },
+        {
+          "letter": "B",
+          "text": "sent"
+        },
+        {
+          "letter": "C",
+          "text": "sending"
+        },
+        {
+          "letter": "D",
+          "text": "to send"
+        }
+      ],
+      "answer": "B",
+      "explanation": [
+        "Câu đã có động từ chính là `was`, nên chỗ trống cần rút gọn mệnh đề quan hệ cho `The letter` (`which was sent in the morning`).",
+        "Bức thư *được gửi* (mang nghĩa bị động), ta rút gọn dùng quá khứ phân từ (V3/ed): `sent`.",
+        "Loại **(A)** vì là động từ nguyên mẫu; loại **(C)** vì mang nghĩa chủ động; loại **(D)** vì `to send` mang nghĩa mục đích.",
+        "**Bẫy TOEIC:** `sent` vừa là quá khứ đơn vừa là V3, nên đáp án đúng có thể trông giống một động từ chia thì. Câu đã có `was` làm động từ chính, nên `sent` ở đây là V3 bị động. **(D)** `to send` (\"lá thư cần gửi\") dễ gây nhầm, nhưng lá thư đã gửi rồi."
+      ],
+      "meaning": "Bức thư được gửi vào buổi sáng là một lời mời tham dự bữa tiệc cuối năm.",
+      "vocab": [
+        {
+          "word": "invitation",
+          "pos": "n",
+          "meaning": "lời mời, thiệp mời",
+          "synonyms": "invite, request to attend"
+        },
+        {
+          "word": "end-of-year",
+          "pos": "adj",
+          "meaning": "cuối năm",
+          "synonyms": "year-end, annual"
+        },
+        {
+          "word": "send",
+          "pos": "v",
+          "meaning": "gửi",
+          "synonyms": "deliver, dispatch, mail"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "The letter"
+      ]
+    },
+    {
+      "id": "NGAY31#0-6",
+      "day": "NGAY31",
+      "num": "6",
+      "section": "II. Chọn đáp án đúng",
+      "sectionIdx": 0,
+      "stem": "Vehicles not ------- their parking permit will be towed away at the owner's expense.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "displayed"
+        },
+        {
+          "letter": "B",
+          "text": "display"
+        },
+        {
+          "letter": "C",
+          "text": "displays"
+        },
+        {
+          "letter": "D",
+          "text": "displaying"
+        }
+      ],
+      "answer": "D",
+      "explanation": [
+        "Câu đã có động từ chính là `will be towed away`, nên chỗ trống cần rút gọn mệnh đề quan hệ phủ định cho `Vehicles` (`which do not display their parking permit`).",
+        "Phía sau có tân ngữ `their parking permit` nên mệnh đề mang nghĩa chủ động, rút gọn dùng V-ing: `displaying`.",
+        "Loại **(B)**, **(C)** vì là động từ chia thì; loại **(A)** vì `displayed` mang nghĩa bị động.",
+        "**Bẫy TOEIC:** Thấy `not` trước chỗ trống dễ khiến bạn nghĩ cần `do not display` và chọn **(B)** `display`. Nhưng câu không có trợ động từ `do`. `not + V-ing / V3` là cách phủ định của cụm phân từ."
+      ],
+      "meaning": "Những phương tiện không trưng bày giấy phép đỗ xe sẽ bị kéo đi và chủ xe phải chịu chi phí.",
+      "vocab": [
+        {
+          "word": "parking permit",
+          "pos": "n.phr",
+          "meaning": "giấy phép đỗ xe",
+          "synonyms": "parking pass, authorization"
+        },
+        {
+          "word": "tow away",
+          "pos": "v.phr",
+          "meaning": "kéo đi (xe vi phạm)",
+          "synonyms": "remove, haul away"
+        },
+        {
+          "word": "at the owner's expense",
+          "pos": "phr",
+          "meaning": "chủ xe tự chịu chi phí",
+          "synonyms": "at the owner's cost"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "will be towed away",
+        "Vehicles",
+        "their parking permit",
+        "not"
+      ]
+    },
+    {
+      "id": "NGAY31#0-7",
+      "day": "NGAY31",
+      "num": "7",
+      "section": "II. Chọn đáp án đúng",
+      "sectionIdx": 0,
+      "stem": "Don't place heavy items on top of boxes ------- fragile items.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "to contain"
+        },
+        {
+          "letter": "B",
+          "text": "contain"
+        },
+        {
+          "letter": "C",
+          "text": "contained"
+        },
+        {
+          "letter": "D",
+          "text": "containing"
+        }
+      ],
+      "answer": "D",
+      "explanation": [
+        "Câu đã có động từ chính ở dạng mệnh lệnh `Don't place`, nên chỗ trống cần rút gọn mệnh đề quan hệ cho danh từ `boxes` (`which contain fragile items`).",
+        "Phía sau có tân ngữ `fragile items` nên mang nghĩa chủ động, ta rút gọn dùng V-ing: `containing`.",
+        "Loại **(B)** vì là động từ chia thì; loại **(C)** vì `contained` mang nghĩa bị động; loại **(A)** vì không phù hợp nghĩa chỉ mục đích.",
+        "**Bẫy TOEIC:** Câu mệnh lệnh `Don't place…` không có chủ ngữ, nên dễ tưởng câu còn thiếu động từ chính và chọn **(B)** `contain`. Ngoài ra, hãy nhớ hộp **chứa** đồ (chủ động, có tân ngữ `fragile items`); đồ mới **được chứa** (`contained`)."
+      ],
+      "meaning": "Đừng đặt các vật nặng lên trên những chiếc hộp chứa đồ dễ vỡ.",
+      "vocab": [
+        {
+          "word": "place",
+          "pos": "v",
+          "meaning": "đặt, để",
+          "synonyms": "put, position, set"
+        },
+        {
+          "word": "contain",
+          "pos": "v",
+          "meaning": "chứa, đựng",
+          "synonyms": "hold, include, enclose"
+        },
+        {
+          "word": "fragile",
+          "pos": "adj",
+          "meaning": "dễ vỡ",
+          "synonyms": "delicate, breakable"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Câu mệnh lệnh",
+        "Chia thì"
+      ],
+      "clues": [
+        "Don't place",
+        "boxes",
+        "fragile items"
+      ]
+    },
+    {
+      "id": "NGAY31#0-8",
+      "day": "NGAY31",
+      "num": "8",
+      "section": "II. Chọn đáp án đúng",
+      "sectionIdx": 0,
+      "stem": "The building ------- unoccupied for three years used to be a movie theater.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "remains"
+        },
+        {
+          "letter": "B",
+          "text": "remained"
+        },
+        {
+          "letter": "C",
+          "text": "remaining"
+        },
+        {
+          "letter": "D",
+          "text": "has remained"
+        }
+      ],
+      "answer": "C",
+      "explanation": [
+        "Câu đã có động từ chính là `used to be`, nên chỗ trống cần rút gọn mệnh đề quan hệ cho `The building` (`which has remained unoccupied`).",
+        "`remain` là nội động từ/liên động từ không dùng ở dạng bị động, ta rút gọn bằng hiện tại phân từ (V-ing): `remaining`.",
+        "Loại **(A)**, **(B)**, **(D)** vì đều là động từ chia thì.",
+        "**Bẫy TOEIC:** `for three years` dễ khiến bạn nghĩ đến thì hiện tại hoàn thành và chọn **(D)** `has remained`. `unoccupied` là tính từ dạng V3 nên cũng dễ làm bạn nghiêng về **(B)** `remained`. Hãy tìm động từ chính trước: `used to be`."
+      ],
+      "meaning": "Tòa nhà bỏ trống suốt ba năm qua từng là một rạp chiếu phim.",
+      "vocab": [
+        {
+          "word": "unoccupied",
+          "pos": "adj",
+          "meaning": "bỏ trống, không có người ở",
+          "synonyms": "vacant, empty"
+        },
+        {
+          "word": "remain",
+          "pos": "v",
+          "meaning": "vẫn, duy trì trạng thái",
+          "synonyms": "stay, continue to be"
+        },
+        {
+          "word": "used to + V",
+          "pos": "phr",
+          "meaning": "đã từng (thói quen/trạng thái trong quá khứ)",
+          "synonyms": "previously, formerly"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "used to be",
+        "The building",
+        "for three years",
+        "unoccupied"
+      ]
+    },
+    {
+      "id": "NGAY31#0-9",
+      "day": "NGAY31",
+      "num": "9",
+      "section": "II. Chọn đáp án đúng",
+      "sectionIdx": 0,
+      "stem": "Workers ------- dangerous chemicals are required to wear protective gear such as safety goggles and gloves.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "handled"
+        },
+        {
+          "letter": "B",
+          "text": "are handling"
+        },
+        {
+          "letter": "C",
+          "text": "handling"
+        },
+        {
+          "letter": "D",
+          "text": "handle"
+        }
+      ],
+      "answer": "C",
+      "explanation": [
+        "Câu đã có động từ chính là `are required`, nên chỗ trống cần rút gọn mệnh đề quan hệ cho `Workers` (`who handle dangerous chemicals`).",
+        "Phía sau có tân ngữ `dangerous chemicals` nên mang nghĩa chủ động, rút gọn dùng V-ing: `handling`.",
+        "Loại **(B)**, **(D)** vì là động từ chia thì; loại **(A)** vì `handled` mang nghĩa bị động.",
+        "**Bẫy TOEIC:** **(B)** `are handling` cũng chứa V-ing, nhưng có thêm `are` nên thành động từ chia thì, khiến câu có hai động từ (`are handling` + `are required`). Đừng thấy V-ing là chọn ngay: phải là **V-ing đứng một mình**."
+      ],
+      "meaning": "Những công nhân xử lý hóa chất nguy hiểm được yêu cầu phải đeo đồ bảo hộ như kính bảo hộ và găng tay.",
+      "vocab": [
+        {
+          "word": "handle",
+          "pos": "v",
+          "meaning": "xử lý, thao tác với",
+          "synonyms": "manage, deal with, operate"
+        },
+        {
+          "word": "protective gear",
+          "pos": "n.phr",
+          "meaning": "đồ bảo hộ",
+          "synonyms": "safety equipment"
+        },
+        {
+          "word": "be required to V",
+          "pos": "v.phr",
+          "meaning": "được yêu cầu làm gì",
+          "synonyms": "be obligated to, must"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "are required",
+        "Workers",
+        "dangerous chemicals"
+      ]
+    },
+    {
+      "id": "NGAY31#0-10",
+      "day": "NGAY31",
+      "num": "10",
+      "section": "II. Chọn đáp án đúng",
+      "sectionIdx": 0,
+      "stem": "To order by mail, fill out the order form in your catalog and mail it in the envelope -------.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "provide"
+        },
+        {
+          "letter": "B",
+          "text": "provides"
+        },
+        {
+          "letter": "C",
+          "text": "provided"
+        },
+        {
+          "letter": "D",
+          "text": "providing"
+        }
+      ],
+      "answer": "C",
+      "explanation": [
+        "Câu đã có động từ chính là `fill out... and mail...`, nên chỗ trống cần rút gọn mệnh đề quan hệ cho danh từ `the envelope` (`which is provided`).",
+        "Phong bì *được cung cấp sẵn* (mang nghĩa bị động), ta rút gọn dùng quá khứ phân từ (V3/ed): `provided`.",
+        "Loại **(A)**, **(B)** vì là động từ chia thì; loại **(D)** vì mang nghĩa chủ động.",
+        "**Bẫy TOEIC:** Chỗ trống ở **cuối câu**, phía sau không có `by` hay tân ngữ, nên dễ gây bối rối. Hãy nhớ các cụm danh từ + V3 đứng sau rất quen thuộc trong TOEIC: `the envelope provided`, `the information provided`, `the documents enclosed`."
+      ],
+      "meaning": "Để đặt hàng qua thư, hãy điền vào phiếu đặt hàng trong danh mục của bạn và gửi nó trong chiếc phong bì được cung cấp sẵn.",
+      "vocab": [
+        {
+          "word": "fill out",
+          "pos": "v.phr",
+          "meaning": "điền vào (đơn, biểu mẫu)",
+          "synonyms": "complete, fill in"
+        },
+        {
+          "word": "catalog",
+          "pos": "n",
+          "meaning": "danh mục sản phẩm",
+          "synonyms": "brochure, directory"
+        },
+        {
+          "word": "provided",
+          "pos": "adj/p.p",
+          "meaning": "được cung cấp sẵn",
+          "synonyms": "enclosed, supplied, furnished"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "the envelope"
+      ]
+    },
+    {
+      "id": "NGAY31#1-1",
+      "day": "NGAY31",
+      "num": "1",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Royal Therapy is now an international brand ------- by customers of all ages.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "recognize"
+        },
+        {
+          "letter": "B",
+          "text": "recognition"
+        },
+        {
+          "letter": "C",
+          "text": "recognizing"
+        },
+        {
+          "letter": "D",
+          "text": "recognized"
+        }
+      ],
+      "answer": "D",
+      "explanation": [
+        "Câu đã có động từ chính là `is`, chỗ trống cần rút gọn mệnh đề quan hệ cho `an international brand` (`which is recognized by customers`).",
+        "Phía sau có `by customers` (dấu hiệu bị động), ta chọn quá khứ phân từ (V3/ed): `recognized`.",
+        "Loại **(A)** vì là động từ nguyên mẫu; loại **(B)** vì là danh từ; loại **(C)** vì mang nghĩa chủ động.",
+        "**Bẫy TOEIC:** **(B)** `recognition` dễ bị chọn vì `brand recognition` (độ nhận diện thương hiệu) là cụm quen thuộc. Nhưng *an international brand recognition by customers* sai ngữ pháp. `by customers` là dấu hiệu chọn V3."
+      ],
+      "meaning": "Royal Therapy hiện là một thương hiệu quốc tế được công nhận bởi khách hàng ở mọi lứa tuổi.",
+      "vocab": [
+        {
+          "word": "international",
+          "pos": "adj",
+          "meaning": "quốc tế",
+          "synonyms": "global, worldwide"
+        },
+        {
+          "word": "brand",
+          "pos": "n",
+          "meaning": "thương hiệu",
+          "synonyms": "label, trademark"
+        },
+        {
+          "word": "recognize",
+          "pos": "v",
+          "meaning": "công nhận, nhận biết",
+          "synonyms": "acknowledge, identify"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "an international brand",
+        "by customers"
+      ]
+    },
+    {
+      "id": "NGAY31#1-2",
+      "day": "NGAY31",
+      "num": "2",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Consumers ------- enthusiastically to the new colors developed by Sanwell Paint.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "responding"
+        },
+        {
+          "letter": "B",
+          "text": "response"
+        },
+        {
+          "letter": "C",
+          "text": "responsively"
+        },
+        {
+          "letter": "D",
+          "text": "responded"
+        }
+      ],
+      "answer": "D",
+      "explanation": [
+        "Phân tích câu: `Consumers` là chủ ngữ, `developed by Sanwell Paint` là rút gọn mệnh đề quan hệ bổ nghĩa cho `the new colors`. Câu đang **thiếu động từ chính**.",
+        "Chọn **(D)** `responded` (động từ thì quá khứ đơn).",
+        "Loại **(A)** vì V-ing không thể làm động từ chính đứng một mình; loại **(B)** là danh từ; loại **(C)** là trạng từ.",
+        "**Bẫy TOEIC:** Thấy `developed` (dạng -ed) dễ tưởng câu đã có động từ chính, rồi chọn **(A)** `responding`. Thực ra `developed by Sanwell Paint` chỉ là cụm rút gọn bổ nghĩa cho `the new colors`. Hãy luôn kiểm tra xem chủ ngữ `Consumers` đã có động từ của nó chưa."
+      ],
+      "meaning": "Người tiêu dùng đã phản hồi một cách nhiệt tình đối với các màu sơn mới do Sanwell Paint phát triển.",
+      "vocab": [
+        {
+          "word": "consumer",
+          "pos": "n",
+          "meaning": "người tiêu dùng",
+          "synonyms": "customer, buyer, client"
+        },
+        {
+          "word": "respond to",
+          "pos": "v.phr",
+          "meaning": "phản hồi, đáp lại",
+          "synonyms": "react to, reply to"
+        },
+        {
+          "word": "enthusiastically",
+          "pos": "adv",
+          "meaning": "một cách nhiệt tình",
+          "synonyms": "eagerly, passionately"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "Consumers",
+        "developed by Sanwell Paint",
+        "the new colors",
+        "developed"
+      ]
+    },
+    {
+      "id": "NGAY31#1-3",
+      "day": "NGAY31",
+      "num": "3",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Online shoppers who experience long waits for their orders tend ------- the business low ratings.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "have given"
+        },
+        {
+          "letter": "B",
+          "text": "gave"
+        },
+        {
+          "letter": "C",
+          "text": "to give"
+        },
+        {
+          "letter": "D",
+          "text": "giving"
+        }
+      ],
+      "answer": "C",
+      "explanation": [
+        "Áp dụng cấu trúc cố định: **tend + to V** (có xu hướng làm gì).",
+        "Loại **(A)**, **(B)**, **(D)** vì sai cấu trúc đi sau động từ `tend`.",
+        "**Bẫy TOEIC:** Chủ ngữ dài có mệnh đề quan hệ (`who experience…`) làm khó nhận ra `tend` mới là động từ chính, nên dễ chọn **(B)** `gave` như thể chỗ trống là động từ chính. Bạn cũng dễ nhầm `experience` là danh từ, nhưng ở đây nó là động từ của mệnh đề quan hệ."
+      ],
+      "meaning": "Những người mua sắm trực tuyến phải chờ đợi lâu cho đơn hàng của họ có xu hướng đánh giá thấp doanh nghiệp đó.",
+      "vocab": [
+        {
+          "word": "experience",
+          "pos": "v",
+          "meaning": "trải qua, gặp phải",
+          "synonyms": "undergo, encounter, face"
+        },
+        {
+          "word": "tend to V",
+          "pos": "v.phr",
+          "meaning": "có xu hướng làm gì",
+          "synonyms": "be likely to, be inclined to"
+        },
+        {
+          "word": "rating",
+          "pos": "n",
+          "meaning": "đánh giá, xếp hạng",
+          "synonyms": "review, evaluation, score"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "To V / V-ing"
+      ],
+      "clues": [
+        "tend",
+        "experience"
+      ]
+    },
+    {
+      "id": "NGAY31#1-4",
+      "day": "NGAY31",
+      "num": "4",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Your e-mail address, work experience, and preferences ------- in our database.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "they record"
+        },
+        {
+          "letter": "B",
+          "text": "are recording"
+        },
+        {
+          "letter": "C",
+          "text": "that the record"
+        },
+        {
+          "letter": "D",
+          "text": "have been recorded"
+        }
+      ],
+      "answer": "D",
+      "explanation": [
+        "Chủ ngữ là danh từ chỉ vật số nhiều (`Your e-mail address, work experience, and preferences`), mang nghĩa *được ghi lại / lưu lại* nên cần động từ chính chia ở thể **bị động**.",
+        "Chỉ có **(D)** `have been recorded` là bị động thì hiện tại hoàn thành đúng ngữ pháp.",
+        "Loại **(A)** vì thừa đại từ `they` và chủ động; loại **(B)** vì chủ động; loại **(C)** vì không có động từ chính.",
+        "**Bẫy TOEIC:** Chủ ngữ gồm ba danh từ nối bằng `and`, nên là **số nhiều** (`have`, không phải *has*), dù `preferences` đứng gần nhất và `address` đứng đầu. **(C)** `that the record` nhìn giống mệnh đề quan hệ nhưng không có động từ."
+      ],
+      "meaning": "Địa chỉ e-mail, kinh nghiệm làm việc và các sở thích của bạn đã được lưu lại trong cơ sở dữ liệu của chúng tôi.",
+      "vocab": [
+        {
+          "word": "preference",
+          "pos": "n",
+          "meaning": "sở thích, sự ưu tiên",
+          "synonyms": "choice, favorite, option"
+        },
+        {
+          "word": "record",
+          "pos": "v",
+          "meaning": "ghi lại, lưu trữ",
+          "synonyms": "document, log, register"
+        },
+        {
+          "word": "database",
+          "pos": "n",
+          "meaning": "cơ sở dữ liệu",
+          "synonyms": "archive, system, records"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chủ động / bị động",
+        "Chia thì"
+      ],
+      "clues": [
+        "Your e-mail address, work experience, and preferences",
+        "preferences",
+        "address"
+      ]
+    },
+    {
+      "id": "NGAY31#1-5",
+      "day": "NGAY31",
+      "num": "5",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "The management team at Otto Corporation offers incentives ------- employee productivity.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "stimulate"
+        },
+        {
+          "letter": "B",
+          "text": "to stimulate"
+        },
+        {
+          "letter": "C",
+          "text": "will stimulate"
+        },
+        {
+          "letter": "D",
+          "text": "are stimulating"
+        }
+      ],
+      "answer": "B",
+      "explanation": [
+        "Câu đã có chủ ngữ `The management team` và động từ chính `offers` kèm tân ngữ `incentives`.",
+        "Chỗ trống cần một động từ nguyên mẫu có `to` (**to V**) để chỉ **mục đích** (*nhằm kích thích năng suất*).",
+        "Loại **(A)**, **(C)**, **(D)** vì là động từ chia thì (không có liên từ nối).",
+        "**Bẫy TOEIC:** Thấy `incentives` (số nhiều) đứng ngay trước chỗ trống, bạn dễ ghép thành *incentives are stimulating* và chọn **(D)**. Nhưng không có liên từ hay đại từ quan hệ nào nối hai động từ chia thì. Cấu trúc đúng là `offer sth to V` (đưa ra cái gì để làm gì)."
+      ],
+      "meaning": "Đội ngũ quản lý tại Tập đoàn Otto đưa ra các khoản khuyến khích nhằm kích thích năng suất làm việc của nhân viên.",
+      "vocab": [
+        {
+          "word": "incentive",
+          "pos": "n",
+          "meaning": "sự khuyến khích, tiền thưởng khích lệ",
+          "synonyms": "bonus, reward, motivation"
+        },
+        {
+          "word": "stimulate",
+          "pos": "v",
+          "meaning": "kích thích, thúc đẩy",
+          "synonyms": "boost, encourage, promote"
+        },
+        {
+          "word": "productivity",
+          "pos": "n",
+          "meaning": "năng suất",
+          "synonyms": "efficiency, output, performance"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "The management team",
+        "offers",
+        "incentives"
+      ]
+    },
+    {
+      "id": "NGAY31#1-6",
+      "day": "NGAY31",
+      "num": "6",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Before the computers leave the factory, they are ------- thoroughly to ensure they have no defects.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "selected"
+        },
+        {
+          "letter": "B",
+          "text": "inspected"
+        },
+        {
+          "letter": "C",
+          "text": "attached"
+        },
+        {
+          "letter": "D",
+          "text": "managed"
+        }
+      ],
+      "answer": "B",
+      "explanation": [
+        "Dựa vào nghĩa của câu: để đảm bảo không có lỗi (`no defects`), máy tính phải được *kiểm tra kỹ lưỡng* trước khi rời nhà máy. Chọn **(B)** `inspected`.",
+        "Loại **(A)** `selected` (được lựa chọn); **(C)** `attached` (được đính kèm); **(D)** `managed` (được quản lý) vì không hợp nghĩa.",
+        "**Bẫy TOEIC:** Cả bốn đáp án đều là V3 và đều đúng ngữ pháp, nên **không thể loại bằng ngữ pháp**, phải dựa vào nghĩa. Từ khóa là `thoroughly` (kỹ lưỡng) và `no defects` (không lỗi). Cụm `inspect thoroughly` là cách kết hợp từ (collocation) quen thuộc."
+      ],
+      "meaning": "Trước khi rời khỏi nhà máy, những chiếc máy tính được kiểm tra kỹ lưỡng để đảm bảo chúng không có lỗi nào.",
+      "vocab": [
+        {
+          "word": "inspect",
+          "pos": "v",
+          "meaning": "kiểm tra, thanh tra",
+          "synonyms": "examine, check, review"
+        },
+        {
+          "word": "thoroughly",
+          "pos": "adv",
+          "meaning": "một cách kỹ lưỡng",
+          "synonyms": "carefully, completely, comprehensively"
+        },
+        {
+          "word": "defect",
+          "pos": "n",
+          "meaning": "lỗi, khuyết điểm",
+          "synonyms": "flaw, fault, imperfection"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Từ vựng"
+      ],
+      "clues": [
+        "no defects",
+        "thoroughly"
+      ]
+    },
+    {
+      "id": "NGAY31#1-7",
+      "day": "NGAY31",
+      "num": "7",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Written permission must ------- before using Thavor Corporation's logo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "to obtain"
+        },
+        {
+          "letter": "B",
+          "text": "obtained"
+        },
+        {
+          "letter": "C",
+          "text": "be obtained"
+        },
+        {
+          "letter": "D",
+          "text": "obtaining"
+        }
+      ],
+      "answer": "C",
+      "explanation": [
+        "Sau động từ khuyết thiếu `must` phải là động từ nguyên mẫu (**V-bare**).",
+        "Chủ ngữ là `Written permission` (giấy phép bằng văn bản - chỉ vật) nên phải chia ở thể **bị động**: **must + be + V3/ed** (`must be obtained`).",
+        "Loại **(A)**, **(B)**, **(D)** vì sai cấu trúc sau `must`.",
+        "**Bẫy TOEIC:** **(B)** `obtained` dễ bị chọn vì nhận ra nghĩa bị động nhưng quên `be`: phải là `must + be + V3`. **(A)** `to obtain` sai vì `must` không đi với `to` (khác với `have to`). Ngoài ra, `before` là giới từ nên phía sau dùng `using`."
+      ],
+      "meaning": "Phải xin được giấy phép bằng văn bản trước khi sử dụng logo của Tập đoàn Thavor.",
+      "vocab": [
+        {
+          "word": "written permission",
+          "pos": "n.phr",
+          "meaning": "giấy phép bằng văn bản",
+          "synonyms": "formal approval, authorization"
+        },
+        {
+          "word": "obtain",
+          "pos": "v",
+          "meaning": "đạt được, xin được",
+          "synonyms": "acquire, get, secure"
+        },
+        {
+          "word": "before + V-ing",
+          "pos": "phr",
+          "meaning": "trước khi làm gì",
+          "synonyms": "prior to"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Từ vựng"
+      ],
+      "clues": [
+        "must",
+        "Written permission",
+        "before",
+        "using"
+      ]
+    },
+    {
+      "id": "NGAY31#1-8",
+      "day": "NGAY31",
+      "num": "8",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Most of the people ------- attended yesterday's workshop have already submitted their feedback.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "who"
+        },
+        {
+          "letter": "B",
+          "text": "those"
+        },
+        {
+          "letter": "C",
+          "text": "whose"
+        },
+        {
+          "letter": "D",
+          "text": "some"
+        }
+      ],
+      "answer": "A",
+      "explanation": [
+        "Phía trước chỗ trống là danh từ chỉ người (`Most of the people`), phía sau là động từ `attended` -> cần đại từ quan hệ làm chủ ngữ chỉ người: `who`.",
+        "Loại **(B)** `those`, **(D)** `some` vì không phải đại từ quan hệ; loại **(C)** `whose` vì sau `whose` phải là danh từ.",
+        "**Bẫy TOEIC:** **(B)** `those` dễ bị chọn vì cụm `those who` rất quen. Nhưng phía trước đã có danh từ `the people`, nên chỉ cần đại từ quan hệ. Động từ chính `have submitted` chia số nhiều theo `the people` (`Most of + N số nhiều`)."
+      ],
+      "meaning": "Hầu hết những người tham dự hội thảo ngày hôm qua đều đã gửi phản hồi của họ.",
+      "vocab": [
+        {
+          "word": "attend",
+          "pos": "v",
+          "meaning": "tham dự",
+          "synonyms": "participate in, join"
+        },
+        {
+          "word": "workshop",
+          "pos": "n",
+          "meaning": "buổi hội thảo, tập huấn",
+          "synonyms": "seminar, conference, training session"
+        },
+        {
+          "word": "submit feedback",
+          "pos": "v.phr",
+          "meaning": "gửi phản hồi",
+          "synonyms": "turn in comments, hand in reviews"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Đại từ"
+      ],
+      "clues": [
+        "Most of the people",
+        "attended",
+        "the people"
+      ]
+    },
+    {
+      "id": "NGAY31#1-9",
+      "day": "NGAY31",
+      "num": "9",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "------- last year, the unpublished novel by Martin Sim has attracted intense interest from several publishing companies.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Discover"
+        },
+        {
+          "letter": "B",
+          "text": "Discovery"
+        },
+        {
+          "letter": "C",
+          "text": "Discovered"
+        },
+        {
+          "letter": "D",
+          "text": "Discovering"
+        }
+      ],
+      "answer": "C",
+      "explanation": [
+        "Đây là dạng rút gọn mệnh đề trạng ngữ (cùng chủ ngữ với mệnh đề chính là `the unpublished novel`).",
+        "Cuốn tiểu thuyết *được phát hiện* vào năm ngoái (mang nghĩa bị động), nên ta rút gọn dùng quá khứ phân từ (V3/ed): `Discovered`.",
+        "Loại **(A)** động từ nguyên mẫu; loại **(B)** danh từ; loại **(D)** V-ing mang nghĩa chủ động.",
+        "**Bẫy TOEIC:** `last year` dễ khiến bạn chọn dạng quá khứ, còn **(B)** `Discovery` thì trông như cụm danh từ *Discovery last year*. Hãy xét chủ ngữ sau dấu phẩy, `the unpublished novel`: cuốn tiểu thuyết **được** phát hiện, không tự phát hiện."
+      ],
+      "meaning": "Được phát hiện vào năm ngoái, cuốn tiểu thuyết chưa xuất bản của Martin Sim đã thu hút sự quan tâm lớn từ một số công ty xuất bản.",
+      "vocab": [
+        {
+          "word": "discover",
+          "pos": "v",
+          "meaning": "phát hiện",
+          "synonyms": "uncover, find, reveal"
+        },
+        {
+          "word": "attract interest",
+          "pos": "v.phr",
+          "meaning": "thu hút sự quan tâm",
+          "synonyms": "draw attention, generate interest"
+        },
+        {
+          "word": "intense",
+          "pos": "adj",
+          "meaning": "mãnh liệt, lớn",
+          "synonyms": "strong, keen, considerable"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Từ loại"
+      ],
+      "clues": [
+        "the unpublished novel",
+        "last year"
+      ]
+    },
+    {
+      "id": "NGAY31#1-10",
+      "day": "NGAY31",
+      "num": "10",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Please provide the exact dimensions of the custom fence you would like built, and your quote will be adjusted -------.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "namely"
+        },
+        {
+          "letter": "B",
+          "text": "accordingly"
+        },
+        {
+          "letter": "C",
+          "text": "frequently"
+        },
+        {
+          "letter": "D",
+          "text": "supposedly"
+        }
+      ],
+      "answer": "B",
+      "explanation": [
+        "Dựa vào nghĩa của câu: hãy cung cấp kích thước chính xác, và báo giá sẽ được điều chỉnh *tương ứng / phù hợp với thông tin đó*. Chọn **(B)** `accordingly`.",
+        "Loại **(A)** `namely` (cụ thể là); **(C)** `frequently` (thường xuyên); **(D)** `supposedly` (được cho là).",
+        "**Bẫy TOEIC:** **(C)** `frequently` cũng hợp ngữ pháp (trạng từ đứng sau động từ bị động), nhưng sai nghĩa: báo giá không \"thường xuyên\" thay đổi. `accordingly` (theo đó, tương ứng) rất hay đứng **cuối câu** trong TOEIC, sau `adjust`, `act`, `plan`, `charge`."
+      ],
+      "meaning": "Vui lòng cung cấp kích thước chính xác của hàng rào đặt làm riêng mà bạn muốn xây dựng, và báo giá của bạn sẽ được điều chỉnh tương ứng.",
+      "vocab": [
+        {
+          "word": "exact dimensions",
+          "pos": "n.phr",
+          "meaning": "kích thước chính xác",
+          "synonyms": "precise measurements"
+        },
+        {
+          "word": "quote",
+          "pos": "n",
+          "meaning": "báo giá",
+          "synonyms": "estimate, price quote"
+        },
+        {
+          "word": "accordingly",
+          "pos": "adv",
+          "meaning": "tương ứng, phù hợp theo đó",
+          "synonyms": "appropriately, correspondingly"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Từ vựng"
+      ],
+      "clues": []
+    },
+    {
+      "id": "NGAY31#1-11",
+      "day": "NGAY31",
+      "num": "11",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Performers ------- from the competition are encouraged to stay and watch the remainder of the show.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "eliminating"
+        },
+        {
+          "letter": "B",
+          "text": "are eliminated"
+        },
+        {
+          "letter": "C",
+          "text": "eliminated"
+        },
+        {
+          "letter": "D",
+          "text": "that eliminate"
+        }
+      ],
+      "answer": "C",
+      "explanation": [
+        "Câu đã có động từ chính là `are encouraged`, nên chỗ trống cần rút gọn mệnh đề quan hệ cho `Performers` (`who are eliminated from the competition`).",
+        "Người biểu diễn *bị loại* khỏi cuộc thi (mang nghĩa bị động), ta rút gọn dùng quá khứ phân từ (V3/ed): `eliminated`.",
+        "Loại **(A)**, **(D)** vì mang nghĩa chủ động; loại **(B)** vì là động từ chia thì.",
+        "**Bẫy TOEIC:** **(B)** `are eliminated` đúng nghĩa bị động nhưng là động từ chia thì, khiến câu có hai động từ (`are eliminated` + `are encouraged`). Đây là bẫy phổ biến nhất của dạng này: **đúng nghĩa nhưng sai cấu trúc**."
+      ],
+      "meaning": "Những người biểu diễn bị loại khỏi cuộc thi được khuyến khích ở lại và xem phần còn lại của chương trình.",
+      "vocab": [
+        {
+          "word": "eliminate",
+          "pos": "v",
+          "meaning": "loại bỏ, loại ra",
+          "synonyms": "remove, exclude, drop"
+        },
+        {
+          "word": "encourage",
+          "pos": "v",
+          "meaning": "khuyến khích",
+          "synonyms": "urge, advise, motivate"
+        },
+        {
+          "word": "remainder",
+          "pos": "n",
+          "meaning": "phần còn lại",
+          "synonyms": "rest, balance"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "are encouraged",
+        "Performers"
+      ]
+    },
+    {
+      "id": "NGAY31#1-12",
+      "day": "NGAY31",
+      "num": "12",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "The conference room remained unavailable due to technical issues ------- during the system inspection.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "discovered"
+        },
+        {
+          "letter": "B",
+          "text": "discovering"
+        },
+        {
+          "letter": "C",
+          "text": "are discovered"
+        },
+        {
+          "letter": "D",
+          "text": "which discovered"
+        }
+      ],
+      "answer": "A",
+      "explanation": [
+        "Câu đã có động từ chính là `remained`, chỗ trống cần rút gọn mệnh đề quan hệ cho `technical issues` (`which were discovered during the system inspection`).",
+        "Các sự cố kỹ thuật *được phát hiện* (mang nghĩa bị động), ta rút gọn dùng quá khứ phân từ (V3/ed): `discovered`.",
+        "Loại **(B)**, **(D)** vì mang nghĩa chủ động; loại **(C)** vì là động từ chia thì.",
+        "**Bẫy TOEIC:** **(D)** `which discovered` có đại từ quan hệ, trông giống cấu trúc chuẩn, nhưng lại mang nghĩa chủ động (sự cố không tự phát hiện). Còn `remained unavailable` là động từ chính + tính từ, không phải cụm rút gọn."
+      ],
+      "meaning": "Phòng hội nghị vẫn không thể sử dụng được do các sự cố kỹ thuật được phát hiện trong quá trình kiểm tra hệ thống.",
+      "vocab": [
+        {
+          "word": "unavailable",
+          "pos": "adj",
+          "meaning": "không có sẵn, không thể dùng được",
+          "synonyms": "out of service, occupied"
+        },
+        {
+          "word": "due to",
+          "pos": "prep",
+          "meaning": "do, bởi vì",
+          "synonyms": "because of, owing to"
+        },
+        {
+          "word": "inspection",
+          "pos": "n",
+          "meaning": "sự kiểm tra",
+          "synonyms": "examination, check, audit"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "remained",
+        "technical issues",
+        "remained unavailable"
+      ]
+    },
+    {
+      "id": "NGAY31#1-13",
+      "day": "NGAY31",
+      "num": "13",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Employees ------- in the training program must submit their reports by Friday.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "participate"
+        },
+        {
+          "letter": "B",
+          "text": "participating"
+        },
+        {
+          "letter": "C",
+          "text": "are participated"
+        },
+        {
+          "letter": "D",
+          "text": "participated"
+        }
+      ],
+      "answer": "B",
+      "explanation": [
+        "Câu đã có động từ chính là `must submit`, chỗ trống cần rút gọn mệnh đề quan hệ cho `Employees` (`who participate in the training program`).",
+        "Nhân viên chủ động `tham gia` (và `participate` là nội động từ không có bị động), ta rút gọn dùng V-ing: `participating`.",
+        "Loại **(A)**, **(C)** vì là động từ chia thì; loại **(D)** vì `participated` mang nghĩa bị động.",
+        "**Bẫy TOEIC:** Thấy giới từ `in` phía sau dễ khiến bạn nghĩ đến bị động và chọn **(C)** `are participated`. Nhưng `participate` là **nội động từ**, không có dạng bị động. **(D)** `participated` dễ bị hiểu là \"đã tham gia\", nhưng V3 đứng sau danh từ mang nghĩa bị động."
+      ],
+      "meaning": "Những nhân viên tham gia chương trình đào tạo phải nộp báo cáo trước thứ Sáu.",
+      "vocab": [
+        {
+          "word": "participate in",
+          "pos": "v.phr",
+          "meaning": "tham gia vào",
+          "synonyms": "take part in, attend, join"
+        },
+        {
+          "word": "training program",
+          "pos": "n.phr",
+          "meaning": "chương trình đào tạo",
+          "synonyms": "workshop, course"
+        },
+        {
+          "word": "submit",
+          "pos": "v",
+          "meaning": "nộp, gửi",
+          "synonyms": "turn in, hand in, file"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "must submit",
+        "Employees"
+      ]
+    },
+    {
+      "id": "NGAY31#1-14",
+      "day": "NGAY31",
+      "num": "14",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "------- with calming colors, our deluxe rooms are the perfect place to relax after a long day.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decorating"
+        },
+        {
+          "letter": "B",
+          "text": "To decorate"
+        },
+        {
+          "letter": "C",
+          "text": "They decorated"
+        },
+        {
+          "letter": "D",
+          "text": "Decorated"
+        }
+      ],
+      "answer": "D",
+      "explanation": [
+        "Dạng rút gọn mệnh đề trạng ngữ cùng chủ ngữ (`our deluxe rooms`).",
+        "Các căn phòng *được trang trí* bằng màu sắc dịu nhẹ (mang nghĩa bị động), ta dùng quá khứ phân từ (V3/ed) đứng đầu câu: `Decorated`.",
+        "Loại **(A)** vì mang nghĩa chủ động; loại **(B)** vì chỉ mục đích; loại **(C)** vì tạo ra 2 mệnh đề không có liên từ.",
+        "**Bẫy TOEIC:** Dễ chọn **(A)** `Decorating` vì nghĩ \"chúng tôi trang trí phòng\". Nhưng chủ ngữ sau dấu phẩy là `our deluxe rooms`, nên phải xét theo căn phòng, và căn phòng **được** trang trí. Trong TOEIC, cụm phân từ đứng đầu câu thường là V3: *Located in…, Designed for…, Founded in…*"
+      ],
+      "meaning": "Được trang trí bằng những gam màu dịu nhẹ, các phòng hạng sang của chúng tôi là nơi hoàn hảo để thư giãn sau một ngày dài.",
+      "vocab": [
+        {
+          "word": "decorate",
+          "pos": "v",
+          "meaning": "trang trí",
+          "synonyms": "furnish, adorn, embellish"
+        },
+        {
+          "word": "deluxe",
+          "pos": "adj",
+          "meaning": "sang trọng, cao cấp",
+          "synonyms": "luxury, upscale, premium"
+        },
+        {
+          "word": "relax",
+          "pos": "v",
+          "meaning": "thư giãn",
+          "synonyms": "unwind, rest"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Từ vựng"
+      ],
+      "clues": [
+        "our deluxe rooms"
+      ]
+    },
+    {
+      "id": "NGAY31#1-15",
+      "day": "NGAY31",
+      "num": "15",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "The documents ------- yesterday are now available online.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "approve"
+        },
+        {
+          "letter": "B",
+          "text": "approving"
+        },
+        {
+          "letter": "C",
+          "text": "approved"
+        },
+        {
+          "letter": "D",
+          "text": "were approved"
+        }
+      ],
+      "answer": "C",
+      "explanation": [
+        "Câu đã có động từ chính là `are`, chỗ trống cần rút gọn mệnh đề quan hệ cho `The documents` (`which were approved yesterday`).",
+        "Tài liệu *được phê duyệt* (mang nghĩa bị động), ta rút gọn dùng quá khứ phân từ (V3/ed): `approved`.",
+        "Loại **(A)**, **(D)** vì là động từ chia thì; loại **(B)** vì `approving` mang nghĩa chủ động.",
+        "**Bẫy TOEIC:** `yesterday` dễ khiến bạn chọn quá khứ đơn, tức **(D)** `were approved`. Nhưng câu đã có `are` làm động từ chính. Trạng từ thời gian quá khứ vẫn có thể đi với V3 rút gọn: *the documents approved yesterday*."
+      ],
+      "meaning": "Các tài liệu được phê duyệt ngày hôm qua hiện đã có sẵn trực tuyến.",
+      "vocab": [
+        {
+          "word": "document",
+          "pos": "n",
+          "meaning": "tài liệu",
+          "synonyms": "file, record, paper"
+        },
+        {
+          "word": "approve",
+          "pos": "v",
+          "meaning": "phê duyệt",
+          "synonyms": "authorize, endorse, accept"
+        },
+        {
+          "word": "available",
+          "pos": "adj",
+          "meaning": "có sẵn",
+          "synonyms": "accessible, obtainable"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "The documents",
+        "yesterday"
+      ]
+    },
+    {
+      "id": "NGAY31#1-16",
+      "day": "NGAY31",
+      "num": "16",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Customers expressed concerns about delays ------- by recent changes in the shipping schedule.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "are caused"
+        },
+        {
+          "letter": "B",
+          "text": "to cause"
+        },
+        {
+          "letter": "C",
+          "text": "causing"
+        },
+        {
+          "letter": "D",
+          "text": "caused"
+        }
+      ],
+      "answer": "D",
+      "explanation": [
+        "Câu đã có động từ chính là `expressed`, chỗ trống cần rút gọn mệnh đề quan hệ cho `delays` (`which are/were caused by recent changes`).",
+        "Phía sau có `by recent changes` (dấu hiệu bị động), ta rút gọn dùng quá khứ phân từ (V3/ed): `caused`.",
+        "Loại **(A)** vì là động từ chia thì; loại **(B)** chỉ mục đích; loại **(C)** mang nghĩa chủ động.",
+        "**Bẫy TOEIC:** `delays` thường là **nguyên nhân** của vấn đề, nên dễ chọn **(C)** `causing` (\"sự chậm trễ gây ra…\"). Nhưng phía sau là `by recent changes` chứ không phải tân ngữ, nên phải dùng bị động: sự chậm trễ **bị gây ra bởi** những thay đổi."
+      ],
+      "meaning": "Khách hàng bày tỏ lo ngại về sự chậm trễ gây ra bởi những thay đổi gần đây trong lịch trình vận chuyển.",
+      "vocab": [
+        {
+          "word": "express concern",
+          "pos": "v.phr",
+          "meaning": "bày tỏ sự lo ngại",
+          "synonyms": "voice worries, raise issues"
+        },
+        {
+          "word": "delay",
+          "pos": "n",
+          "meaning": "sự chậm trễ",
+          "synonyms": "postponement, hold-up"
+        },
+        {
+          "word": "shipping schedule",
+          "pos": "n.phr",
+          "meaning": "lịch trình vận chuyển",
+          "synonyms": "delivery timetable"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chia thì"
+      ],
+      "clues": [
+        "expressed",
+        "delays",
+        "by recent changes"
+      ]
+    },
+    {
+      "id": "NGAY31#1-17",
+      "day": "NGAY31",
+      "num": "17",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Mount Teide is Spain's only peak that ------- above 3,500 meters.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "rise"
+        },
+        {
+          "letter": "B",
+          "text": "rises"
+        },
+        {
+          "letter": "C",
+          "text": "to rise"
+        },
+        {
+          "letter": "D",
+          "text": "rising"
+        }
+      ],
+      "answer": "B",
+      "explanation": [
+        "Sau đại từ quan hệ `that` (thay thế cho danh từ số ít `Spain's only peak`), ta cần động từ chia theo ngôi thứ 3 số ít ở thì hiện tại đơn: `rises`.",
+        "Loại **(A)** vì là động từ số nhiều; loại **(C)**, **(D)** vì không phải động từ chia thì.",
+        "**Bẫy TOEIC:** Bẫy **ngược** với cả bài: thấy cả bài đều chọn phân từ nên dễ chọn **(D)** `rising`. Nhưng đã có đại từ quan hệ `that` thì phải **chia động từ**, theo tiền ngữ `peak` (số ít) nên chọn `rises`."
+      ],
+      "meaning": "Núi Teide là đỉnh núi duy nhất của Tây Ban Nha cao trên 3.500 mét.",
+      "vocab": [
+        {
+          "word": "peak",
+          "pos": "n",
+          "meaning": "đỉnh núi",
+          "synonyms": "summit, top"
+        },
+        {
+          "word": "rise",
+          "pos": "v",
+          "meaning": "dâng lên, vươn cao",
+          "synonyms": "reach, ascend, climb"
+        },
+        {
+          "word": "above",
+          "pos": "prep",
+          "meaning": "trên, vượt quá",
+          "synonyms": "over, exceeding"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Đại từ"
+      ],
+      "clues": [
+        "Spain's only peak",
+        "peak"
+      ]
+    },
+    {
+      "id": "NGAY31#1-18",
+      "day": "NGAY31",
+      "num": "18",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Graduates of our certification program usually ------- quickly to the working world.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "adapt"
+        },
+        {
+          "letter": "B",
+          "text": "adapts"
+        },
+        {
+          "letter": "C",
+          "text": "adapting"
+        },
+        {
+          "letter": "D",
+          "text": "is adapted"
+        }
+      ],
+      "answer": "A",
+      "explanation": [
+        "Chủ ngữ chính của câu là `Graduates` (danh từ số nhiều), nên động từ chính phải chia ở dạng số nhiều thì hiện tại đơn (có trạng từ `usually`): `adapt`.",
+        "Loại **(B)**, **(D)** vì là động từ số ít; loại **(C)** vì V-ing không thể làm động từ chính đứng một mình.",
+        "**Bẫy TOEIC:** Danh từ số ít `program` đứng sát chỗ trống dễ khiến bạn chọn **(B)** `adapts`. Chủ ngữ thật là `Graduates` (số nhiều); `of our certification program` chỉ là cụm bổ nghĩa. Ngoài ra, `adapt to` mang nghĩa chủ động, nên **(D)** `is adapted` sai cả về số lẫn thể."
+      ],
+      "meaning": "Những người tốt nghiệp từ chương trình cấp chứng chỉ của chúng tôi thường thích nghi nhanh chóng với môi trường làm việc.",
+      "vocab": [
+        {
+          "word": "graduate",
+          "pos": "n",
+          "meaning": "người tốt nghiệp",
+          "synonyms": "alumnus, completer"
+        },
+        {
+          "word": "certification",
+          "pos": "n",
+          "meaning": "chứng chỉ, sự chứng nhận",
+          "synonyms": "qualification, license"
+        },
+        {
+          "word": "adapt to",
+          "pos": "v.phr",
+          "meaning": "thích nghi với",
+          "synonyms": "adjust to, acclimate to"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Trạng từ"
+      ],
+      "clues": [
+        "Graduates",
+        "usually",
+        "program",
+        "of our certification program"
+      ]
+    },
+    {
+      "id": "NGAY31#1-19",
+      "day": "NGAY31",
+      "num": "19",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "Ms. Velling instructed ------- who need additional office supplies to send her a list of items by e-mail.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "these"
+        },
+        {
+          "letter": "B",
+          "text": "they"
+        },
+        {
+          "letter": "C",
+          "text": "those"
+        },
+        {
+          "letter": "D",
+          "text": "them"
+        }
+      ],
+      "answer": "C",
+      "explanation": [
+        "Áp dụng cấu trúc đại từ chỉ người số nhiều đứng trước mệnh đề quan hệ: **those + who + V(số nhiều)** (*những người mà...*).",
+        "Loại **(A)** `these`, **(B)** `they`, **(D)** `them` vì không dùng làm tiền tố cho `who` trong văn phong trang trọng chuẩn TOEIC.",
+        "**Bẫy TOEIC:** **(B)** `they who` và **(D)** `them who` nghe có vẻ tự nhiên khi dịch sát tiếng Việt (\"họ, những người mà…\") nhưng không chuẩn. Dù chỗ trống là tân ngữ của `instructed`, ta vẫn dùng `those who`. Cấu trúc đi kèm: `instruct sb to V`."
+      ],
+      "meaning": "Bà Velling đã hướng dẫn những người cần thêm văn phòng phẩm gửi cho bà ấy danh sách các mặt hàng qua e-mail.",
+      "vocab": [
+        {
+          "word": "instruct",
+          "pos": "v",
+          "meaning": "hướng dẫn, chỉ dẫn",
+          "synonyms": "direct, advise, tell"
+        },
+        {
+          "word": "additional",
+          "pos": "adj",
+          "meaning": "thêm, bổ sung",
+          "synonyms": "extra, supplementary, further"
+        },
+        {
+          "word": "office supplies",
+          "pos": "n.phr",
+          "meaning": "văn phòng phẩm",
+          "synonyms": "stationery, equipment"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Đại từ"
+      ],
+      "clues": [
+        "who",
+        "instructed"
+      ]
+    },
+    {
+      "id": "NGAY31#1-20",
+      "day": "NGAY31",
+      "num": "20",
+      "section": "III. Bài tập TOEIC thực tế",
+      "sectionIdx": 1,
+      "stem": "World Now is a magazine ------- quarterly and distributed to the Asia Pacific region.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "publish"
+        },
+        {
+          "letter": "B",
+          "text": "published"
+        },
+        {
+          "letter": "C",
+          "text": "publishing"
+        },
+        {
+          "letter": "D",
+          "text": "is published"
+        }
+      ],
+      "answer": "B",
+      "explanation": [
+        "Liên từ `and` nối hai thành phần song song: phía sau là quá khứ phân từ `distributed` (rút gọn mệnh đề quan hệ bị động cho `a magazine`), nên phía trước cũng phải dùng quá khứ phân từ (V3/ed): `published`.",
+        "Loại **(A)**, **(D)** vì là động từ chia thì; loại **(C)** vì mang nghĩa chủ động.",
+        "**Bẫy TOEIC:** Trạng từ `quarterly` chen giữa khiến khó thấy cấu trúc song song `published … and distributed`. **(D)** `is published` trông hợp lý (*a magazine is published*) nhưng câu đã có `is` làm động từ chính. `quarterly` (hằng quý) ở đây là trạng từ, không phải danh từ."
+      ],
+      "meaning": "World Now là một tạp chí được xuất bản hàng quý và phân phối tới khu vực Châu Á - Thái Bình Dương.",
+      "vocab": [
+        {
+          "word": "publish",
+          "pos": "v",
+          "meaning": "xuất bản",
+          "synonyms": "issue, print, release"
+        },
+        {
+          "word": "quarterly",
+          "pos": "adv",
+          "meaning": "hàng quý (3 tháng một lần)",
+          "synonyms": "every three months"
+        },
+        {
+          "word": "distribute",
+          "pos": "v",
+          "meaning": "phân phối",
+          "synonyms": "deliver, circulate, supply"
+        }
+      ],
+      "dayTitle": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+      "tags": [
+        "Chủ động / bị động"
+      ],
+      "clues": [
+        "distributed",
+        "a magazine",
+        "quarterly"
+      ]
+    }
+  ],
+  "id": "NGAY31",
+  "grammar": "# Cụm phân từ & rút gọn mệnh đề quan hệ trong TOEIC Part 5\n\nĐây là dạng câu hỏi rất hay gặp: chỗ trống đứng **sau một danh từ** (hoặc **đầu câu**), các đáp án là nhiều dạng của cùng một động từ (`V`, `V-s`, `V-ing`, `V3/ed`). Đáp án thường là **V-ing** hoặc **V3/ed** — một mệnh đề quan hệ đã được rút gọn.\n\n> **Quy trình 3 bước:** ① Câu **đã có động từ chính** chưa? → ② Nếu có rồi, chỗ trống là **cụm phân từ** (không chọn động từ chia thì). → ③ Danh từ được bổ nghĩa **tự làm** hành động (chủ động → `V-ing`) hay **bị tác động** (bị động → `V3/ed`)?\n\n---\n\n## 1. Cách rút gọn mệnh đề quan hệ\n\nBỏ đại từ quan hệ (`who / which / that`) và trợ động từ `be`, rồi đổi động từ:\n\n| Mệnh đề quan hệ đầy đủ | Rút gọn | Nghĩa |\n|---|---|---|\n| `who / which + V (chủ động)` | **V-ing** | chủ động |\n| `who / which + be + V3/ed` | **V3/ed** | bị động |\n| `who / which + be + V-ing` | **V-ing** | chủ động (tiếp diễn) |\n\n* *the meeting **which is scheduled** for July 20* → *the meeting **scheduled** for July 20*.\n* *people **who purchase** a second car* → *people **purchasing** a second car*.\n* *Vehicles **which do not display** their permit* → *Vehicles **not displaying** their permit* (phủ định: `not` đặt trước phân từ).\n\n## 2. Bước 1 — Câu đã có động từ chính chưa?\n\n* **Đã có** → chỗ trống là cụm bổ nghĩa, loại các đáp án động từ chia thì (`V`, `V-s`, `V-ed` làm vị ngữ):\n  * *All staff members **should attend** the meeting ------- for July 20.* → **scheduled**.\n  * *The number of people ------- a second car **has risen** sharply.* → **purchasing**.\n* **Chưa có** → chỗ trống chính là động từ chính, phải chia thì:\n  * *Consumers ------- enthusiastically to the new colors developed by Sanwell Paint.* → **responded** (`developed by…` chỉ là cụm rút gọn, không phải động từ chính).\n  * *Graduates of our certification program usually ------- quickly…* → **adapt**.\n* Đứng sau `who / which / that` thì **không** rút gọn, phải chia động từ theo tiền ngữ: *Spain's only peak that ------- above 3,500 meters.* → **rises**.\n\n> **Mẹo:** Phân từ (`V-ing`, `V3/ed`) **không bao giờ** tự làm động từ chính. Nếu câu còn thiếu vị ngữ, loại ngay V-ing đứng một mình.\n\n## 3. Bước 2 — Chủ động (V-ing) hay bị động (V3/ed)?\n\n| Dấu hiệu | Chọn | Ví dụ trong bài |\n|---|---|---|\n| Có **tân ngữ** ngay sau chỗ trống | **V-ing** | *boxes **containing** fragile items*, *Workers **handling** dangerous chemicals* |\n| Có `by + tác nhân` phía sau | **V3/ed** | *locations **serviced** by Darton Moving*, *delays **caused** by recent changes* |\n| Danh từ chỉ vật **bị** tác động, không có tân ngữ | **V3/ed** | *The letter **sent** in the morning*, *The documents **approved** yesterday* |\n| **Nội động từ** (không có bị động) | **V-ing** | *flights **leaving** for Paris*, *The building **remaining** unoccupied* |\n| Người **tham gia** (`participate in`) | **V-ing** | *Employees **participating** in the training program* |\n\n* Cuối câu, sau danh từ, không có tân ngữ: *mail it in the envelope -------.* → **provided** (phong bì *được cung cấp*).\n* Người **bị** loại khỏi cuộc thi: *Performers ------- from the competition* → **eliminated**.\n\n## 4. Cụm phân từ đứng đầu câu\n\n`V-ing / V3/ed …, S + V`: chủ ngữ của cụm phân từ **chính là chủ ngữ của mệnh đề chính** phía sau dấu phẩy.\n\n* *------- last year, **the unpublished novel** by Martin Sim has attracted…* → **Discovered** (cuốn tiểu thuyết *được phát hiện*).\n* *------- with calming colors, **our deluxe rooms** are the perfect place…* → **Decorated** (phòng *được trang trí*).\n* Tự hỏi: chủ ngữ phía sau dấu phẩy **làm** hay **bị** hành động? Làm → `V-ing`, bị → `V3/ed`.\n\n## 5. Các cấu trúc khác xuất hiện trong bài\n\n* **Bị động với động từ khuyết thiếu:** `must / can / should + be + V3`: *Written permission must ------- before using…* → **be obtained**.\n* **Bị động thì hiện tại hoàn thành:** `have / has been + V3`: *Your e-mail address, work experience, and preferences ------- in our database.* → **have been recorded**.\n* `be + V3` sau chủ ngữ chỉ vật: *they are ------- thoroughly* → **inspected**.\n* **To V chỉ mục đích:** *offers incentives ------- employee productivity* → **to stimulate**.\n* `tend + to V`: *tend ------- the business low ratings* → **to give**.\n* `those who + V số nhiều` (những người mà): *instructed ------- who need additional office supplies* → **those**.\n* Phân từ nối bằng `and`: *a magazine **published** quarterly **and distributed** to…* — hai phân từ cùng dạng.\n\n## 6. Ghi nhớ nhanh\n\n* Câu **đã có** động từ chính + chỗ trống sau danh từ → chọn **V-ing** hoặc **V3/ed**.\n* Sau chỗ trống có **tân ngữ** → **V-ing**; có **`by`** hoặc không có tân ngữ với động từ ngoại động → **V3/ed**.\n* Nội động từ (`leave`, `remain`, `rise`, `arrive`, `participate`) → không có dạng bị động, dùng **V-ing**.\n* Cụm phân từ đầu câu → xét **chủ ngữ sau dấu phẩy**.\n* Sau `who / which / that` → phải **chia động từ** theo tiền ngữ, không dùng phân từ.\n"
+}

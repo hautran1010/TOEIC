@@ -539,5 +539,201 @@
         "Điền câu vào đoạn văn"
       ]
     }
+  },
+  {
+    "id": "NGAY31",
+    "file": "NGAY31.json",
+    "num": 31,
+    "label": "Ngày 31",
+    "title": "NGÀY 31 – CỤM PHÂN TỪ & RÚT GỌN MỆNH ĐỀ QUAN HỆ",
+    "topic": "Cụm phân từ & rút gọn mệnh đề quan hệ",
+    "questions": 30,
+    "sections": 2,
+    "hasGrammar": true,
+    "words": [
+      "staff member",
+      "attend",
+      "be scheduled for",
+      "the number of + n(số nhiều)",
+      "purchase",
+      "rise sharply",
+      "location",
+      "service",
+      "include",
+      "flight",
+      "leave for",
+      "only",
+      "invitation",
+      "end-of-year",
+      "send",
+      "parking permit",
+      "tow away",
+      "at the owner's expense",
+      "place",
+      "contain",
+      "fragile",
+      "unoccupied",
+      "remain",
+      "used to + v",
+      "handle",
+      "protective gear",
+      "be required to v",
+      "fill out",
+      "catalog",
+      "provided",
+      "international",
+      "brand",
+      "recognize",
+      "consumer",
+      "respond to",
+      "enthusiastically",
+      "experience",
+      "tend to v",
+      "rating",
+      "preference",
+      "record",
+      "database",
+      "incentive",
+      "stimulate",
+      "productivity",
+      "inspect",
+      "thoroughly",
+      "defect",
+      "written permission",
+      "obtain",
+      "before + v-ing",
+      "workshop",
+      "submit feedback",
+      "discover",
+      "attract interest",
+      "intense",
+      "exact dimensions",
+      "quote",
+      "accordingly",
+      "eliminate",
+      "encourage",
+      "remainder",
+      "unavailable",
+      "due to",
+      "inspection",
+      "participate in",
+      "training program",
+      "submit",
+      "decorate",
+      "deluxe",
+      "relax",
+      "document",
+      "approve",
+      "available",
+      "express concern",
+      "delay",
+      "shipping schedule",
+      "peak",
+      "rise",
+      "above",
+      "graduate",
+      "certification",
+      "adapt to",
+      "instruct",
+      "additional",
+      "office supplies",
+      "publish",
+      "quarterly",
+      "distribute"
+    ],
+    "qtags": {
+      "NGAY31#0-1": [
+        "Chia thì"
+      ],
+      "NGAY31#0-2": [
+        "Chia thì"
+      ],
+      "NGAY31#0-3": [
+        "Chia thì"
+      ],
+      "NGAY31#0-4": [
+        "Chia thì"
+      ],
+      "NGAY31#0-5": [
+        "Chia thì"
+      ],
+      "NGAY31#0-6": [
+        "Chia thì"
+      ],
+      "NGAY31#0-7": [
+        "Câu mệnh lệnh",
+        "Chia thì"
+      ],
+      "NGAY31#0-8": [
+        "Chia thì"
+      ],
+      "NGAY31#0-9": [
+        "Chia thì"
+      ],
+      "NGAY31#0-10": [
+        "Chia thì"
+      ],
+      "NGAY31#1-1": [
+        "Chia thì"
+      ],
+      "NGAY31#1-2": [
+        "Chia thì"
+      ],
+      "NGAY31#1-3": [
+        "To V / V-ing"
+      ],
+      "NGAY31#1-4": [
+        "Chủ động / bị động",
+        "Chia thì"
+      ],
+      "NGAY31#1-5": [
+        "Chia thì"
+      ],
+      "NGAY31#1-6": [
+        "Từ vựng"
+      ],
+      "NGAY31#1-7": [
+        "Từ vựng"
+      ],
+      "NGAY31#1-8": [
+        "Đại từ"
+      ],
+      "NGAY31#1-9": [
+        "Từ loại"
+      ],
+      "NGAY31#1-10": [
+        "Từ vựng"
+      ],
+      "NGAY31#1-11": [
+        "Chia thì"
+      ],
+      "NGAY31#1-12": [
+        "Chia thì"
+      ],
+      "NGAY31#1-13": [
+        "Chia thì"
+      ],
+      "NGAY31#1-14": [
+        "Từ vựng"
+      ],
+      "NGAY31#1-15": [
+        "Chia thì"
+      ],
+      "NGAY31#1-16": [
+        "Chia thì"
+      ],
+      "NGAY31#1-17": [
+        "Đại từ"
+      ],
+      "NGAY31#1-18": [
+        "Trạng từ"
+      ],
+      "NGAY31#1-19": [
+        "Đại từ"
+      ],
+      "NGAY31#1-20": [
+        "Chủ động / bị động"
+      ]
+    }
   }
 ]
