@@ -39,14 +39,14 @@ Theme.apply();
 const Sfx = {
   ctx: null,
   enabled() { return Store.get('sound', true); },
-  tone(freq, start, dur, type = 'sine') {
+  tone(freq, start, dur, type = 'sine', vol = 0.25) {
     const t = this.ctx.currentTime + start;
     const o = this.ctx.createOscillator();
     const g = this.ctx.createGain();
     o.type = type;
     o.frequency.value = freq;
     g.gain.setValueAtTime(0.0001, t);
-    g.gain.exponentialRampToValueAtTime(0.08, t + 0.02);
+    g.gain.exponentialRampToValueAtTime(vol, t + 0.01);
     g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
     o.connect(g).connect(this.ctx.destination);
     o.start(t);
@@ -56,8 +56,17 @@ const Sfx = {
     if (!this.enabled()) return;
     try {
       this.ctx = this.ctx || new (window.AudioContext || window.webkitAudioContext)();
-      if (ok) { this.tone(660, 0, 0.12); this.tone(990, 0.1, 0.18); }
-      else { this.tone(240, 0, 0.25, 'triangle'); }
+      this.ctx.resume();
+      if (ok) {
+        // Hợp âm vui: Đô – Mi – Sol đi lên nhanh
+        this.tone(523.3, 0, 0.18, 'triangle');
+        this.tone(659.3, 0.08, 0.18, 'triangle');
+        this.tone(784, 0.16, 0.4, 'triangle');
+      } else {
+        // Buzz trầm: hai nốt đi xuống
+        this.tone(220, 0, 0.18, 'triangle');
+        this.tone(165, 0.15, 0.3, 'triangle');
+      }
     } catch { /* trình duyệt không hỗ trợ âm thanh */ }
   },
 };
