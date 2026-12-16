@@ -252,6 +252,12 @@ function renderSettings() {
       </div>
       <label class="check"><input type="checkbox" id="soundChk" ${Sfx.enabled() ? 'checked' : ''}> Âm thanh khi trả lời đúng / sai</label>
     </section>
+${Lock.config() ? `
+    <section class="card setup">
+      <h3 class="flush">Mật khẩu</h3>
+      <p class="muted">Trình duyệt này đang nhớ mật khẩu. Bấm "Khóa lại" để phải nhập lại mật khẩu ở lần mở sau (nên dùng trên máy lạ).</p>
+      <div class="row"><button class="btn" id="lockBtn">Khóa lại</button></div>
+    </section>` : ''}
 
     <section class="card setup">
       <h3 class="flush">Giọng đọc</h3>
@@ -277,6 +283,8 @@ function renderSettings() {
     updateThemeButton();
     renderSettings();
   };
+  const lockBtn = document.getElementById('lockBtn');
+  if (lockBtn) lockBtn.onclick = () => Lock.lock();
   document.getElementById('soundChk').onchange = (e) => { Store.set('sound', e.target.checked); if (e.target.checked) Sfx.play(true); };
   document.getElementById('exportBtn').onclick = () => {
     const blob = new Blob([JSON.stringify(Store.exportAll(), null, 2)], { type: 'application/json' });
