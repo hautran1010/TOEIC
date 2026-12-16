@@ -33,6 +33,12 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      # Gắn mã phiên bản (?v=...) vào link CSS/JS trong index.html, để sau mỗi lần
+      # cập nhật trình duyệt tự tải bản mới thay vì dùng bản cũ trong bộ nhớ đệm
+      - name: Stamp asset versions
+        run: |
+          sed -i -E "s#(src|href)=\"((css|js)/[^\"?]+\.(css|js))\"#\1=\"\2?v=${GITHUB_SHA::8}\"#g" index.html
+          grep -c "?v=${GITHUB_SHA::8}" index.html
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
